@@ -11156,11 +11156,10 @@ slate-history@^0.59.0:
     immer "^5.0.0"
     is-plain-object "^3.0.0"
 
-slate-hyperscript@^0.59.0:
-  version "0.59.0"
-  resolved "https://registry.yarnpkg.com/slate-hyperscript/-/slate-hyperscript-0.59.0.tgz#3bab0c418854b3e26530064c142b8a64b87dc7a8"
-  dependencies:
-    is-plain-object "^3.0.0"
+slate-hyperscript@^0.148.0:
+  version "0.148.1"
+  resolved "https://registry.yarnpkg.com/slate-hyperscript/-/slate-hyperscript-0.148.1.tgz#fac908a213f6dd0a8fd27f8f2e625f35070d5ae3"
+  integrity sha512-4tZoBwUa5ZgUh1DaoiUP/LjW+d8USmQOxDRhkWVRB1iVIGeaShz9X6mmLy6LxnOM2hMjt9Aspu8Fu9zllXTfow==
 
 slate@^0.60.2:
   version "0.60.2"
